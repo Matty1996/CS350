@@ -1,8 +1,4 @@
-# CS350
-
-# CS 350 Emerging Systems Architectures and Technologies
-
-# CS 350 Emerging Systems Architectures and Technologies
+# CS 350 
 
 ## Summarize the project and what problem it was solving.
 I made a thermostat on the Raspberry Pi that reads the room temperature. We used a breadboard, a temperature sensor, an LCD screen, buttons, and LEDs. You can change the mode and set point with the buttons, and the LEDs show when it's heating or cooling.
